@@ -1,18 +1,18 @@
-### Hi there <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
+# Hi, I'm Yash Sehgal
 
-## About me 
+I study Computer Science at Manipal University Jaipur. I build tools that help people decide what to do next, whether they're troubleshooting a laptop or waiting for a GPU slot.
 
-A 15-year-old teen with over two years of solid programming experience. Curious, lead-minded, always willing to learn, and open to new technologies , I am learning java and python and have a bit of experience in HTML and CSS…
+## Selected projects
 
-Apart from coding, I enjoy designing user interfaces for mobile and web apps. I also have a keen interest in physics and tech related stuff.<br>
+| Project | What you can try |
+| --- | --- |
+| [Dell Support Bot](https://github.com/yash022/langchain-rag) | Ask a troubleshooting question and check the answer against the Dell documents it cites. |
+| [GPU Reservations](https://github.com/yash022/gpu-management) | Cancel a booking and see how the next person in the queue gets a chance to claim it. |
+| [Patient Locker](https://github.com/yash022/health-insurance-query-automation) | Compare an insurer's request with sample documents to see which items are missing or need review. |
+| [Traffic Route Simulator](https://github.com/yash022/traffic_route_project) | Change the number of drivers and compare individual route choices with the fastest split for the group. |
 
-![image](https://raw.githubusercontent.com/roshan9419/roshan9419/master/hadder.gif)
+## Experience
 
+I've worked on AI search at **Paytm**, UPI home screen personalization at **BharatPe**, and interface design and usability testing at **Wadhwani AI**.
 
-### Programming Languages I know or work with
-
- ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-## My Github Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=yash022&count_private=true&show_icons=true&custom_title=My%20GitHub%20stats" align="center">
+[Portfolio](https://yashsehgal.tech/)
